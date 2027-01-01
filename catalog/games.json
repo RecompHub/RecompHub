@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:01:36.262187108Z",
+  "generatedAt": "2027-01-01T14:40:35.364097670Z",
   "games": [
     {
       "id": "zelda64-mm",
@@ -48,7 +48,7 @@
           "htmlUrl": "https://github.com/Zelda64Recomp/Zelda64Recomp/releases/tag/v1.2.2"
         },
         "releaseCount": 7,
-        "totalDownloads": 438664
+        "totalDownloads": 439527
       },
       "game": {
         "title": "The Legend of Zelda: Majora's Mask",
@@ -123,7 +123,7 @@
           "htmlUrl": "https://github.com/sonicdcer/Starfox64Recomp/releases/tag/1.0.3"
         },
         "releaseCount": 4,
-        "totalDownloads": 35639
+        "totalDownloads": 35713
       },
       "game": {
         "title": "Star Fox 64",
@@ -189,7 +189,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 2178,
+        "stars": 2181,
         "firstReleaseAt": "2026-01-24T19:29:09Z",
         "latestRelease": {
           "tag": "v1.0.2",
@@ -198,7 +198,7 @@
           "htmlUrl": "https://github.com/BanjoRecomp/BanjoRecomp/releases/tag/v1.0.2"
         },
         "releaseCount": 3,
-        "totalDownloads": 169760
+        "totalDownloads": 170063
       },
       "game": {
         "title": "Banjo-Kazooie",
@@ -274,7 +274,7 @@
           "htmlUrl": "https://github.com/Rainchus/Donkey-Kong-64-Recompiled/releases/tag/v1.0.3"
         },
         "releaseCount": 4,
-        "totalDownloads": 68554
+        "totalDownloads": 68840
       },
       "game": {
         "title": "Donkey Kong 64",
@@ -355,7 +355,7 @@
           "htmlUrl": "https://github.com/klorfmorf/Goemon64Recomp/releases/tag/v0.2.0-dev"
         },
         "releaseCount": 5,
-        "totalDownloads": 27704
+        "totalDownloads": 27755
       },
       "game": {
         "title": "Mystical Ninja Starring Goemon",
@@ -430,7 +430,7 @@
           "htmlUrl": "https://github.com/RevoSucks/BM64Recomp/releases/tag/v1.0.0"
         },
         "releaseCount": 1,
-        "totalDownloads": 26355
+        "totalDownloads": 26412
       },
       "game": {
         "title": "Bomberman 64",
@@ -505,7 +505,7 @@
           "htmlUrl": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled/releases/tag/v0.9.1"
         },
         "releaseCount": 3,
-        "totalDownloads": 19172
+        "totalDownloads": 19214
       },
       "game": {
         "title": "Mega Man 64",
@@ -580,7 +580,7 @@
           "htmlUrl": "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/tag/v1.2.3"
         },
         "releaseCount": 7,
-        "totalDownloads": 14300
+        "totalDownloads": 14374
       },
       "game": {
         "title": "Harvest Moon 64",
@@ -651,7 +651,7 @@
           "htmlUrl": "https://github.com/theboy181/drmario64_recomp_plus/releases/tag/1.0.0"
         },
         "releaseCount": 1,
-        "totalDownloads": 12703
+        "totalDownloads": 12712
       },
       "game": {
         "title": "Dr. Mario 64",
@@ -728,7 +728,7 @@
           "htmlUrl": "https://github.com/cdlewis/snowboardkids2-recomp/releases/tag/v2.0.2"
         },
         "releaseCount": 2,
-        "totalDownloads": 10013
+        "totalDownloads": 10047
       },
       "game": {
         "title": "Snowboard Kids 2",
@@ -813,7 +813,7 @@
           "htmlUrl": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
         },
         "releaseCount": 20,
-        "totalDownloads": 24534
+        "totalDownloads": 24671
       },
       "game": {
         "title": "Pokémon Snap",
@@ -896,7 +896,7 @@
           "htmlUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.14"
         },
         "releaseCount": 27,
-        "totalDownloads": 45698
+        "totalDownloads": 46709
       },
       "game": {
         "title": "Conker's Bad Fur Day",
@@ -974,7 +974,7 @@
           "htmlUrl": "https://github.com/RevoSucks/CV64Recomp/releases/tag/v0.5.0"
         },
         "releaseCount": 1,
-        "totalDownloads": 1031
+        "totalDownloads": 1054
       },
       "game": {
         "title": "Castlevania",
@@ -1042,7 +1042,7 @@
         "homepage": "https://twilitrealm.dev",
         "license": "CC0-1.0",
         "topics": [],
-        "stars": 6769,
+        "stars": 6773,
         "firstReleaseAt": "2026-04-24T03:44:05Z",
         "latestRelease": {
           "tag": "v2.0.4",
@@ -1051,7 +1051,7 @@
           "htmlUrl": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4"
         },
         "releaseCount": 25,
-        "totalDownloads": 1777056
+        "totalDownloads": 1783624
       },
       "game": {
         "title": "The Legend of Zelda: Twilight Princess",
@@ -1491,7 +1491,7 @@
           "vulkan",
           "windows"
         ],
-        "stars": 5258,
+        "stars": 5261,
         "firstReleaseAt": "2026-10-10T22:37:56Z",
         "latestRelease": {
           "tag": "windows-v3.4.0",
@@ -1500,7 +1500,7 @@
           "htmlUrl": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.4.0"
         },
         "releaseCount": 35,
-        "totalDownloads": 1117259
+        "totalDownloads": 1122647
       },
       "game": {
         "title": "God of War III: Remastered",
@@ -1814,7 +1814,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 2520,
+        "stars": 2524,
         "firstReleaseAt": "2026-10-15T00:17:51Z",
         "latestRelease": {
           "tag": "v0.3.17",
@@ -1823,7 +1823,7 @@
           "htmlUrl": "https://github.com/Supermedo/uncharted_pc/releases/tag/v0.3.17"
         },
         "releaseCount": 18,
-        "totalDownloads": 282619
+        "totalDownloads": 283688
       },
       "game": {
         "title": "Uncharted: The Nathan Drake Collection",
@@ -1886,7 +1886,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 5521,
+        "stars": 5520,
         "firstReleaseAt": "2025-03-01T11:01:14Z",
         "latestRelease": {
           "tag": "v1.0.3",
@@ -1895,7 +1895,7 @@
           "htmlUrl": "https://github.com/hedge-dev/UnleashedRecomp/releases/tag/v1.0.3"
         },
         "releaseCount": 4,
-        "totalDownloads": 785867
+        "totalDownloads": 786570
       },
       "game": {
         "title": "Sonic Unleashed",
@@ -1962,7 +1962,7 @@
         "homepage": null,
         "license": "BSD-3-Clause",
         "topics": [],
-        "stars": 1912,
+        "stars": 1915,
         "firstReleaseAt": "2026-06-04T21:32:32Z",
         "latestRelease": {
           "tag": "v2.1.1",
@@ -1971,7 +1971,7 @@
           "htmlUrl": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.1"
         },
         "releaseCount": 11,
-        "totalDownloads": 173890
+        "totalDownloads": 174233
       },
       "game": {
         "title": "Skate 3",
@@ -2036,7 +2036,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 1283,
+        "stars": 1284,
         "firstReleaseAt": "2026-08-02T21:38:11Z",
         "latestRelease": {
           "tag": "v1.3.0p",
@@ -2045,7 +2045,7 @@
           "htmlUrl": "https://github.com/BlackLabelHQ/SymphonyRecomp/releases/tag/v1.3.0p"
         },
         "releaseCount": 15,
-        "totalDownloads": 115510
+        "totalDownloads": 115945
       },
       "game": {
         "title": "Castlevania: Symphony of the Night",
@@ -2112,7 +2112,7 @@
         "homepage": null,
         "license": "BSD-3-Clause",
         "topics": [],
-        "stars": 983,
+        "stars": 985,
         "firstReleaseAt": "2026-08-23T01:33:50Z",
         "latestRelease": {
           "tag": "v1.6.0",
@@ -2121,7 +2121,7 @@
           "htmlUrl": "https://github.com/zolaware/reblue/releases/tag/v1.6.0"
         },
         "releaseCount": 25,
-        "totalDownloads": 81862
+        "totalDownloads": 82083
       },
       "game": {
         "title": "Blue Dragon",
@@ -2194,7 +2194,7 @@
           "htmlUrl": "https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0"
         },
         "releaseCount": 3,
-        "totalDownloads": 37122
+        "totalDownloads": 37317
       },
       "game": {
         "title": "Mario Kart 64",
@@ -2347,13 +2347,13 @@
         "stars": 269,
         "firstReleaseAt": "2026-10-10T19:10:23Z",
         "latestRelease": {
-          "tag": "v1.2.11",
-          "name": "1.2.11 – Ingame UX / front-row seats",
-          "publishedAt": "2026-12-23T13:23:51Z",
-          "htmlUrl": "https://github.com/previouslevelgames/recharged/releases/tag/v1.2.11"
+          "tag": "v1.2.12",
+          "name": "1.2.12 – RANKED queue, stadium preferences and random captain",
+          "publishedAt": "2026-12-31T19:04:33Z",
+          "htmlUrl": "https://github.com/previouslevelgames/recharged/releases/tag/v1.2.12"
         },
         "releaseCount": 39,
-        "totalDownloads": 47447
+        "totalDownloads": 48207
       },
       "game": {
         "title": "Mario Strikers Charged",
@@ -2413,7 +2413,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 294,
+        "stars": 297,
         "firstReleaseAt": "2026-10-07T15:43:51Z",
         "latestRelease": {
           "tag": "v0.5.0",
@@ -2422,7 +2422,7 @@
           "htmlUrl": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/tag/v0.5.0"
         },
         "releaseCount": 22,
-        "totalDownloads": 99899
+        "totalDownloads": 100688
       },
       "game": {
         "title": "New Super Mario Bros. Wii",
@@ -2495,7 +2495,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 1554,
+        "stars": 1560,
         "firstReleaseAt": "2026-08-23T20:28:40Z",
         "latestRelease": {
           "tag": "v0.9.15",
@@ -2504,7 +2504,7 @@
           "htmlUrl": "https://github.com/patchzyy/Wiicompiled/releases/tag/v0.9.15"
         },
         "releaseCount": 32,
-        "totalDownloads": 349412
+        "totalDownloads": 351200
       },
       "game": {
         "title": "Mario Kart Wii",
@@ -2569,7 +2569,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 919,
+        "stars": 929,
         "firstReleaseAt": "2026-10-13T16:15:43Z",
         "latestRelease": {
           "tag": "v2.1.0",
@@ -2578,7 +2578,7 @@
           "htmlUrl": "https://github.com/keepvaibin/nebula/releases/tag/v2.1.0"
         },
         "releaseCount": 8,
-        "totalDownloads": 99493
+        "totalDownloads": 102947
       },
       "game": {
         "title": "Super Mario Galaxy",
@@ -2645,7 +2645,7 @@
         "homepage": "https://www.harbourmasters.org/",
         "license": null,
         "topics": [],
-        "stars": 6298,
+        "stars": 6301,
         "firstReleaseAt": "2023-08-14T21:22:21Z",
         "latestRelease": {
           "tag": "9.3.3",
@@ -2654,7 +2654,7 @@
           "htmlUrl": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3"
         },
         "releaseCount": 55,
-        "totalDownloads": 2739592
+        "totalDownloads": 2742282
       },
       "game": {
         "title": "The Legend of Zelda: Ocarina of Time",
@@ -2723,7 +2723,7 @@
         "homepage": null,
         "license": "CC0-1.0",
         "topics": [],
-        "stars": 2615,
+        "stars": 2616,
         "firstReleaseAt": "2024-05-27T01:01:57Z",
         "latestRelease": {
           "tag": "5.0.1",
@@ -2732,7 +2732,7 @@
           "htmlUrl": "https://github.com/2ship2harkinian/2ship2harkinian/releases/tag/5.0.1"
         },
         "releaseCount": 16,
-        "totalDownloads": 805024
+        "totalDownloads": 805844
       },
       "game": {
         "title": "The Legend of Zelda: Majora's Mask",
@@ -2808,7 +2808,7 @@
           "htmlUrl": "https://github.com/HarbourMasters/Starship/releases/tag/v2.0.0"
         },
         "releaseCount": 2,
-        "totalDownloads": 243139
+        "totalDownloads": 243354
       },
       "game": {
         "title": "Star Fox 64",
@@ -2875,7 +2875,7 @@
         "homepage": "https://harbourmasters.github.io/SpaghettiKart/",
         "license": null,
         "topics": [],
-        "stars": 2534,
+        "stars": 2533,
         "firstReleaseAt": "2025-11-15T22:21:45Z",
         "latestRelease": {
           "tag": "1.0.0",
@@ -2884,7 +2884,7 @@
           "htmlUrl": "https://github.com/HarbourMasters/SpaghettiKart/releases/tag/1.0.0"
         },
         "releaseCount": 3,
-        "totalDownloads": 270268
+        "totalDownloads": 270625
       },
       "game": {
         "title": "Mario Kart 64",
@@ -2960,7 +2960,7 @@
           "sm64",
           "sm64ex-coop"
         ],
-        "stars": 1625,
+        "stars": 1628,
         "firstReleaseAt": "2024-07-02T00:02:31Z",
         "latestRelease": {
           "tag": "v1.5.1",
@@ -2969,7 +2969,7 @@
           "htmlUrl": "https://github.com/coop-deluxe/sm64coopdx/releases/tag/v1.5.1"
         },
         "releaseCount": 16,
-        "totalDownloads": 1814853
+        "totalDownloads": 1816980
       },
       "game": {
         "title": "Super Mario 64",
@@ -3033,7 +3033,7 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 2144,
+        "stars": 2145,
         "firstReleaseAt": "2024-05-14T09:41:23Z",
         "latestRelease": {
           "tag": "ci-dev-build",
@@ -3042,7 +3042,7 @@
           "htmlUrl": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/tag/ci-dev-build"
         },
         "releaseCount": 1,
-        "totalDownloads": 29380
+        "totalDownloads": 29512
       },
       "game": {
         "title": "Perfect Dark",
@@ -3120,7 +3120,7 @@
           "htmlUrl": "https://github.com/open-goal/launcher/releases/tag/v2.13.3"
         },
         "releaseCount": 96,
-        "totalDownloads": 559492
+        "totalDownloads": 560718
       },
       "game": {
         "title": "Jak and Daxter: The Precursor Legacy",
@@ -3199,7 +3199,7 @@
           "htmlUrl": "https://github.com/open-goal/launcher/releases/tag/v2.13.3"
         },
         "releaseCount": 96,
-        "totalDownloads": 559492
+        "totalDownloads": 560718
       },
       "game": {
         "title": "Jak II",
@@ -3262,7 +3262,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 99,
+        "stars": 100,
         "firstReleaseAt": "2026-10-12T22:04:37Z",
         "latestRelease": {
           "tag": "v1.4.1",
@@ -3271,7 +3271,7 @@
           "htmlUrl": "https://github.com/thiagordsfx/urban-reign-recomp/releases/tag/v1.4.1"
         },
         "releaseCount": 8,
-        "totalDownloads": 8920
+        "totalDownloads": 8993
       },
       "game": {
         "title": "Urban Reign",
@@ -3340,7 +3340,7 @@
           "htmlUrl": "https://github.com/obaidr1/hercules-recompiled/releases/tag/v0.5.12"
         },
         "releaseCount": 17,
-        "totalDownloads": 17133
+        "totalDownloads": 17299
       },
       "game": {
         "title": "Disney's Hercules Action Game",
@@ -3404,7 +3404,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 428,
+        "stars": 430,
         "firstReleaseAt": "2026-10-25T23:52:21Z",
         "latestRelease": {
           "tag": "v0.6.0",
@@ -3413,7 +3413,7 @@
           "htmlUrl": "https://github.com/OAleex/OpenShao/releases/tag/v0.6.0"
         },
         "releaseCount": 6,
-        "totalDownloads": 35880
+        "totalDownloads": 36099
       },
       "game": {
         "title": "Mortal Kombat: Shaolin Monks",
@@ -3478,7 +3478,7 @@
         "homepage": "https://discord.gg/AJJbJAzNNJ",
         "license": null,
         "topics": [],
-        "stars": 5111,
+        "stars": 5112,
         "firstReleaseAt": "2023-08-17T01:18:40Z",
         "latestRelease": {
           "tag": "v0.3",
@@ -3487,7 +3487,7 @@
           "htmlUrl": "https://github.com/snesrev/zelda3/releases/tag/v0.3"
         },
         "releaseCount": 1,
-        "totalDownloads": 28114
+        "totalDownloads": 28212
       },
       "game": {
         "title": "The Legend of Zelda: A Link to the Past",
@@ -3553,16 +3553,16 @@
         "homepage": "https://discord.gg/ENPW4KMV3E",
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 6147,
+        "stars": 6165,
         "firstReleaseAt": "2026-10-06T17:55:21Z",
         "latestRelease": {
-          "tag": "windows-v1.9.9",
-          "name": "Bloodborne PC 1.9.9",
-          "publishedAt": "2026-12-08T11:04:06Z",
-          "htmlUrl": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.9"
+          "tag": "windows-v1.9.10",
+          "name": "Bloodborne PC 1.9.10",
+          "publishedAt": "2026-12-31T21:47:08Z",
+          "htmlUrl": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.10"
         },
-        "releaseCount": 39,
-        "totalDownloads": 1164165
+        "releaseCount": 40,
+        "totalDownloads": 1172652
       },
       "game": {
         "title": "Bloodborne",
@@ -3629,16 +3629,16 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 4326,
+        "stars": 4331,
         "firstReleaseAt": "2026-07-18T01:21:55Z",
         "latestRelease": {
-          "tag": "v0.4.31",
-          "name": "0.4.31",
-          "publishedAt": "2026-12-31T04:55:13Z",
-          "htmlUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.31"
+          "tag": "v0.4.35",
+          "name": "0.4.35",
+          "publishedAt": "2026-12-31T18:25:11Z",
+          "htmlUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.35"
         },
-        "releaseCount": 307,
-        "totalDownloads": 1660095
+        "releaseCount": 311,
+        "totalDownloads": 1669569
       },
       "game": {
         "title": "Pokémon Red Version",
@@ -3702,7 +3702,7 @@
         "homepage": "https://www.patreon.com/loreanxavier",
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 2703,
+        "stars": 2704,
         "firstReleaseAt": "2026-10-07T10:02:44Z",
         "latestRelease": {
           "tag": "v1.1.8",
@@ -3711,7 +3711,7 @@
           "htmlUrl": "https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.8"
         },
         "releaseCount": 18,
-        "totalDownloads": 249283
+        "totalDownloads": 250530
       },
       "game": {
         "title": "P.T.",
@@ -3777,7 +3777,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 2782,
+        "stars": 2784,
         "firstReleaseAt": "2026-10-23T23:56:49Z",
         "latestRelease": {
           "tag": "v0.6.4",
@@ -3786,7 +3786,7 @@
           "htmlUrl": "https://github.com/peiikai/LASRecomp/releases/tag/v0.6.4"
         },
         "releaseCount": 25,
-        "totalDownloads": 97540
+        "totalDownloads": 98154
       },
       "game": {
         "title": "The Legend of Zelda: Link's Awakening",
@@ -3849,7 +3849,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 2281,
+        "stars": 2288,
         "firstReleaseAt": "2026-10-19T20:42:30Z",
         "latestRelease": {
           "tag": "v0.81.6",
@@ -3858,7 +3858,7 @@
           "htmlUrl": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81.6"
         },
         "releaseCount": 44,
-        "totalDownloads": 208183
+        "totalDownloads": 209939
       },
       "game": {
         "title": "Shadow of the Colossus",
@@ -3926,7 +3926,7 @@
         "homepage": null,
         "license": "MPL-2.0",
         "topics": [],
-        "stars": 2118,
+        "stars": 2120,
         "firstReleaseAt": "2026-10-05T22:12:13Z",
         "latestRelease": {
           "tag": "v0.6.3",
@@ -3935,7 +3935,7 @@
           "htmlUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.3"
         },
         "releaseCount": 28,
-        "totalDownloads": 216165
+        "totalDownloads": 218770
       },
       "game": {
         "title": "The Legend of Zelda: The Wind Waker HD",
@@ -4011,7 +4011,7 @@
           "vulkan",
           "windows"
         ],
-        "stars": 1405,
+        "stars": 1407,
         "firstReleaseAt": "2026-10-14T21:52:17Z",
         "latestRelease": {
           "tag": "v2026.12.05-6eeab66",
@@ -4020,7 +4020,7 @@
           "htmlUrl": "https://github.com/HayatoG/iss_pc/releases/tag/v2026.12.05-6eeab66"
         },
         "releaseCount": 45,
-        "totalDownloads": 183851
+        "totalDownloads": 185153
       },
       "game": {
         "title": "Infamous: Second Son",
@@ -4098,7 +4098,7 @@
           "htmlUrl": "https://github.com/arcanite24/pinyon-shift/releases/tag/v0.9.5"
         },
         "releaseCount": 30,
-        "totalDownloads": 176885
+        "totalDownloads": 177505
       },
       "game": {
         "title": "Forza Horizon",
@@ -4166,7 +4166,7 @@
           "htmlUrl": "https://github.com/djyt/cannonball/releases/tag/v0.34"
         },
         "releaseCount": 4,
-        "totalDownloads": 16673
+        "totalDownloads": 16696
       },
       "game": {
         "title": "OutRun",
@@ -4232,7 +4232,7 @@
         "homepage": "https://ghostship.net64.dev/",
         "license": "MIT",
         "topics": [],
-        "stars": 1011,
+        "stars": 1012,
         "firstReleaseAt": "2026-01-18T03:32:47Z",
         "latestRelease": {
           "tag": "3.0.0",
@@ -4241,7 +4241,7 @@
           "htmlUrl": "https://github.com/HarbourMasters/Ghostship/releases/tag/3.0.0"
         },
         "releaseCount": 5,
-        "totalDownloads": 187849
+        "totalDownloads": 188555
       },
       "game": {
         "title": "Super Mario 64",
@@ -4309,16 +4309,16 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 1140,
+        "stars": 1143,
         "firstReleaseAt": "2026-09-06T04:28:07Z",
         "latestRelease": {
-          "tag": "v1.2.3",
+          "tag": "v1.2.8",
           "name": null,
-          "publishedAt": "2026-12-20T11:40:52Z",
-          "htmlUrl": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.3"
+          "publishedAt": "2027-01-01T10:44:46Z",
+          "htmlUrl": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.8"
         },
-        "releaseCount": 73,
-        "totalDownloads": 223176
+        "releaseCount": 74,
+        "totalDownloads": 225231
       },
       "game": {
         "title": "Lost Odyssey",
@@ -4397,7 +4397,7 @@
           "survival-horror",
           "xbox"
         ],
-        "stars": 997,
+        "stars": 999,
         "firstReleaseAt": "2026-03-10T02:30:11Z",
         "latestRelease": {
           "tag": "final-beta",
@@ -4406,7 +4406,7 @@
           "htmlUrl": "https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta"
         },
         "releaseCount": 19,
-        "totalDownloads": 225221
+        "totalDownloads": 229421
       },
       "game": {
         "title": "Silent Hill",
@@ -4469,7 +4469,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 1246,
+        "stars": 1248,
         "firstReleaseAt": "2026-10-16T20:44:24Z",
         "latestRelease": {
           "tag": "v0.5.1",
@@ -4478,7 +4478,7 @@
           "htmlUrl": "https://github.com/OverkillLabs3/driveclub-recomp/releases/tag/v0.5.1"
         },
         "releaseCount": 16,
-        "totalDownloads": 117719
+        "totalDownloads": 118301
       },
       "game": {
         "title": "Driveclub",
@@ -4548,7 +4548,7 @@
           "htmlUrl": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.9-beta"
         },
         "releaseCount": 32,
-        "totalDownloads": 156830
+        "totalDownloads": 158267
       },
       "game": {
         "title": "Dante's Inferno",
@@ -4611,7 +4611,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 713,
+        "stars": 714,
         "firstReleaseAt": "2022-01-09T11:22:27Z",
         "latestRelease": {
           "tag": "v26.03.28.0-stable",
@@ -4620,7 +4620,7 @@
           "htmlUrl": "https://github.com/Eukaryot/sonic3air/releases/tag/v26.03.28.0-stable"
         },
         "releaseCount": 36,
-        "totalDownloads": 2049009
+        "totalDownloads": 2052338
       },
       "game": {
         "title": "Sonic the Hedgehog 3 & Knuckles",
@@ -4686,7 +4686,7 @@
           "vulkan",
           "windows"
         ],
-        "stars": 790,
+        "stars": 791,
         "firstReleaseAt": "2026-10-12T18:22:03Z",
         "latestRelease": {
           "tag": "v0.4",
@@ -4695,7 +4695,7 @@
           "htmlUrl": "https://github.com/GetLostIn/CTR-NitroFueled-PC/releases/tag/v0.4"
         },
         "releaseCount": 5,
-        "totalDownloads": 58401
+        "totalDownloads": 58500
       },
       "game": {
         "title": "Crash Team Racing Nitro-Fueled",
@@ -4759,7 +4759,7 @@
         "homepage": "https://discord.gg/AJJbJAzNNJ",
         "license": null,
         "topics": [],
-        "stars": 658,
+        "stars": 659,
         "firstReleaseAt": "2023-08-16T22:38:38Z",
         "latestRelease": {
           "tag": "v0.1",
@@ -4768,7 +4768,7 @@
           "htmlUrl": "https://github.com/snesrev/smw/releases/tag/v0.1"
         },
         "releaseCount": 1,
-        "totalDownloads": 26880
+        "totalDownloads": 26920
       },
       "game": {
         "title": "Super Mario World",
@@ -4837,7 +4837,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 651,
+        "stars": 650,
         "firstReleaseAt": "2026-09-14T04:32:32Z",
         "latestRelease": {
           "tag": "v0.5.0",
@@ -4846,7 +4846,7 @@
           "htmlUrl": "https://github.com/999sian/melee-pc/releases/tag/v0.5.0"
         },
         "releaseCount": 21,
-        "totalDownloads": 79991
+        "totalDownloads": 80431
       },
       "game": {
         "title": "Super Smash Bros. Melee",
@@ -4909,7 +4909,7 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 822,
+        "stars": 826,
         "firstReleaseAt": "2026-09-06T04:00:03Z",
         "latestRelease": {
           "tag": "1.7.0",
@@ -4918,7 +4918,7 @@
           "htmlUrl": "https://github.com/himdo/Fable-2-Recomp/releases/tag/1.7.0"
         },
         "releaseCount": 13,
-        "totalDownloads": 52518
+        "totalDownloads": 52856
       },
       "game": {
         "title": "Fable II",
@@ -4993,7 +4993,7 @@
           "htmlUrl": "https://github.com/BodbDearg/PsyDoom/releases/tag/releases/1.1.1"
         },
         "releaseCount": 27,
-        "totalDownloads": 31831
+        "totalDownloads": 31870
       },
       "game": {
         "title": "Doom",
@@ -5143,7 +5143,7 @@
         "homepage": "https://www.harbourmasters.org",
         "license": "CC0-1.0",
         "topics": [],
-        "stars": 607,
+        "stars": 608,
         "firstReleaseAt": "2026-09-17T01:19:09Z",
         "latestRelease": {
           "tag": "1.0.4",
@@ -5152,7 +5152,7 @@
           "htmlUrl": "https://github.com/HarbourMasters/PaperBoat/releases/tag/1.0.4"
         },
         "releaseCount": 5,
-        "totalDownloads": 62919
+        "totalDownloads": 63906
       },
       "game": {
         "title": "Paper Mario",
@@ -5228,7 +5228,7 @@
           "htmlUrl": "https://github.com/JRickey/BattleShip/releases/tag/v1.6"
         },
         "releaseCount": 33,
-        "totalDownloads": 85876
+        "totalDownloads": 86083
       },
       "game": {
         "title": "Super Smash Bros.",
@@ -5308,7 +5308,7 @@
           "windows",
           "zelda"
         ],
-        "stars": 752,
+        "stars": 753,
         "firstReleaseAt": "2026-09-29T13:53:58Z",
         "latestRelease": {
           "tag": "v0.14.0",
@@ -5317,7 +5317,7 @@
           "htmlUrl": "https://github.com/chrissotraidis/bluewake/releases/tag/v0.14.0"
         },
         "releaseCount": 12,
-        "totalDownloads": 74296
+        "totalDownloads": 74786
       },
       "game": {
         "title": "The Legend of Zelda: The Wind Waker",
@@ -5402,7 +5402,7 @@
           "htmlUrl": "https://github.com/HayatoG/tlg_pc/releases/tag/v2026.11.14-ee3327d"
         },
         "releaseCount": 18,
-        "totalDownloads": 46269
+        "totalDownloads": 46371
       },
       "game": {
         "title": "The Last Guardian",
@@ -5481,7 +5481,7 @@
           "steam-deck",
           "windows"
         ],
-        "stars": 677,
+        "stars": 678,
         "firstReleaseAt": "2026-10-06T00:17:26Z",
         "latestRelease": {
           "tag": "v0.12.9",
@@ -5490,7 +5490,7 @@
           "htmlUrl": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.9"
         },
         "releaseCount": 74,
-        "totalDownloads": 105208
+        "totalDownloads": 105813
       },
       "game": {
         "title": "Ico",
@@ -5569,7 +5569,7 @@
           "spider-man",
           "xenosrecomp"
         ],
-        "stars": 568,
+        "stars": 570,
         "firstReleaseAt": "2026-10-04T20:43:09Z",
         "latestRelease": {
           "tag": "v1.1",
@@ -5578,7 +5578,7 @@
           "htmlUrl": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
         },
         "releaseCount": 2,
-        "totalDownloads": 28687
+        "totalDownloads": 28914
       },
       "game": {
         "title": "Spider-Man: Edge of Time",
@@ -5716,16 +5716,16 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 508,
+        "stars": 512,
         "firstReleaseAt": "2026-08-09T02:20:44Z",
         "latestRelease": {
-          "tag": "v0.9.1",
-          "name": "0.9.1",
-          "publishedAt": "2026-12-31T02:31:06Z",
-          "htmlUrl": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.9.1"
+          "tag": "v0.9.9",
+          "name": "0.9.9",
+          "publishedAt": "2027-01-01T08:01:15Z",
+          "htmlUrl": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.9.9"
         },
-        "releaseCount": 194,
-        "totalDownloads": 247411
+        "releaseCount": 202,
+        "totalDownloads": 251242
       },
       "game": {
         "title": "Pokémon Gold Version",
@@ -5862,16 +5862,16 @@
         "homepage": "https://discord.gg/Heag4zPJbx",
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 500,
+        "stars": 501,
         "firstReleaseAt": "2026-07-08T05:20:16Z",
         "latestRelease": {
-          "tag": "v0.0.7.1",
-          "name": "The Simpsons Game — Recompiled v0.0.7.1",
-          "publishedAt": "2026-11-15T12:48:24Z",
-          "htmlUrl": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.1"
+          "tag": "v0.0.7.2",
+          "name": "The Simpsons Game — Recompiled v0.0.7.2",
+          "publishedAt": "2027-01-01T07:39:23Z",
+          "htmlUrl": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.2"
         },
-        "releaseCount": 23,
-        "totalDownloads": 54246
+        "releaseCount": 24,
+        "totalDownloads": 54853
       },
       "game": {
         "title": "The Simpsons Game",
@@ -5937,7 +5937,7 @@
           "nintendo-gamecube",
           "super-mario-strikers"
         ],
-        "stars": 453,
+        "stars": 452,
         "firstReleaseAt": "2026-09-13T12:44:41Z",
         "latestRelease": {
           "tag": "v2.0.0",
@@ -5946,7 +5946,7 @@
           "htmlUrl": "https://github.com/new-coke/strikers/releases/tag/v2.0.0"
         },
         "releaseCount": 10,
-        "totalDownloads": 45067
+        "totalDownloads": 45288
       },
       "game": {
         "title": "Super Mario Strikers",
@@ -6015,7 +6015,7 @@
           "htmlUrl": "https://github.com/saxons-kicks/theorder1886-port/releases/tag/windows-v0.9.1"
         },
         "releaseCount": 33,
-        "totalDownloads": 48903
+        "totalDownloads": 48980
       },
       "game": {
         "title": "The Order: 1886",
@@ -6101,7 +6101,7 @@
           "htmlUrl": "https://github.com/LittleBitUA/DownpourRecomp/releases/tag/v1.1.8"
         },
         "releaseCount": 10,
-        "totalDownloads": 25940
+        "totalDownloads": 26008
       },
       "game": {
         "title": "Silent Hill: Downpour",
@@ -6172,7 +6172,7 @@
           "htmlUrl": "https://github.com/Zorkats/G-Diffuser/releases/tag/v1.2.3"
         },
         "releaseCount": 11,
-        "totalDownloads": 26963
+        "totalDownloads": 27080
       },
       "game": {
         "title": "F-Zero X",
@@ -6246,7 +6246,7 @@
           "htmlUrl": "https://github.com/Rainchus/Quest64-Recomp/releases/tag/v0.1"
         },
         "releaseCount": 1,
-        "totalDownloads": 9574
+        "totalDownloads": 9595
       },
       "game": {
         "title": "Quest 64",
@@ -6309,7 +6309,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 426,
+        "stars": 429,
         "firstReleaseAt": "2026-10-16T01:39:30Z",
         "latestRelease": {
           "tag": "v1.1.8",
@@ -6318,7 +6318,7 @@
           "htmlUrl": "https://github.com/rob646464/luigis-mansion-recompiled/releases/tag/v1.1.8"
         },
         "releaseCount": 11,
-        "totalDownloads": 44912
+        "totalDownloads": 45236
       },
       "game": {
         "title": "Luigi's Mansion",
@@ -6380,7 +6380,7 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 333,
+        "stars": 334,
         "firstReleaseAt": "2026-08-27T17:16:43Z",
         "latestRelease": {
           "tag": "v0.0.17",
@@ -6389,7 +6389,7 @@
           "htmlUrl": "https://github.com/elliotttate/DKC1Recomp/releases/tag/v0.0.17"
         },
         "releaseCount": 16,
-        "totalDownloads": 27137
+        "totalDownloads": 27247
       },
       "game": {
         "title": "Donkey Kong Country",
@@ -6470,7 +6470,7 @@
           "htmlUrl": "https://github.com/psxrestore/Condemned2Recomp/releases/tag/0.6.1"
         },
         "releaseCount": 14,
-        "totalDownloads": 16585
+        "totalDownloads": 16658
       },
       "game": {
         "title": "Condemned 2: Bloodshot",
@@ -6531,7 +6531,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 383,
+        "stars": 384,
         "firstReleaseAt": "2026-09-26T17:29:57Z",
         "latestRelease": {
           "tag": "v0.3.0",
@@ -6540,7 +6540,7 @@
           "htmlUrl": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/tag/v0.3.0"
         },
         "releaseCount": 15,
-        "totalDownloads": 79943
+        "totalDownloads": 80326
       },
       "game": {
         "title": "Yu-Gi-Oh! Forbidden Memories",
@@ -6606,16 +6606,16 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 319,
+        "stars": 321,
         "firstReleaseAt": "2026-08-10T07:19:24Z",
         "latestRelease": {
-          "tag": "Version1.0.28",
-          "name": "DKR-R v1.0.28",
-          "publishedAt": "2026-12-30T01:03:21Z",
-          "htmlUrl": "https://github.com/ThatGuyMcd/DKR-R/releases/tag/Version1.0.28"
+          "tag": "Version1.0.29",
+          "name": "DKR-R v1.0.29",
+          "publishedAt": "2026-12-31T17:55:01Z",
+          "htmlUrl": "https://github.com/ThatGuyMcd/DKR-R/releases/tag/Version1.0.29"
         },
-        "releaseCount": 31,
-        "totalDownloads": 92398
+        "releaseCount": 32,
+        "totalDownloads": 95358
       },
       "game": {
         "title": "Diddy Kong Racing",
@@ -6678,7 +6678,7 @@
         "homepage": null,
         "license": "AGPL-3.0",
         "topics": [],
-        "stars": 840,
+        "stars": 841,
         "firstReleaseAt": "2026-10-06T08:28:15Z",
         "latestRelease": {
           "tag": "v0.1.39.6",
@@ -6687,7 +6687,7 @@
           "htmlUrl": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6"
         },
         "releaseCount": 60,
-        "totalDownloads": 294317
+        "totalDownloads": 295040
       },
       "game": {
         "title": "Dragon Ball Z: Budokai Tenkaichi 3",
@@ -6763,7 +6763,7 @@
           "htmlUrl": "https://github.com/danielalves96/gow-pc-port/releases/tag/launcher-v0.4.0"
         },
         "releaseCount": 17,
-        "totalDownloads": 37690
+        "totalDownloads": 37920
       },
       "game": {
         "title": "God of War",
@@ -6842,7 +6842,7 @@
           "static-recompilation",
           "windows"
         ],
-        "stars": 315,
+        "stars": 314,
         "firstReleaseAt": "2026-10-25T07:36:56Z",
         "latestRelease": {
           "tag": "v0.6.1",
@@ -6851,7 +6851,7 @@
           "htmlUrl": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1"
         },
         "releaseCount": 8,
-        "totalDownloads": 36123
+        "totalDownloads": 36401
       },
       "game": {
         "title": "God of War",
@@ -6937,7 +6937,7 @@
           "htmlUrl": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.7.0"
         },
         "releaseCount": 11,
-        "totalDownloads": 31158
+        "totalDownloads": 31346
       },
       "game": {
         "title": "God of War: Chains of Olympus",
@@ -7000,7 +7000,7 @@
         "homepage": "https://halocombatevolved.com/",
         "license": "AGPL-3.0",
         "topics": [],
-        "stars": 2150,
+        "stars": 2151,
         "firstReleaseAt": "2026-12-22T17:47:43Z",
         "latestRelease": {
           "tag": "build-706",
@@ -7009,7 +7009,7 @@
           "htmlUrl": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-706"
         },
         "releaseCount": 5,
-        "totalDownloads": 23500
+        "totalDownloads": 25048
       },
       "game": {
         "title": "Halo: Combat Evolved",
@@ -7075,7 +7075,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 1660,
+        "stars": 1663,
         "firstReleaseAt": "2026-03-13T23:42:48Z",
         "latestRelease": {
           "tag": "v1.0.0",
@@ -7084,7 +7084,7 @@
           "htmlUrl": "https://github.com/flyngmt/Nookery/releases/tag/v1.0.0"
         },
         "releaseCount": 10,
-        "totalDownloads": 49872
+        "totalDownloads": 50026
       },
       "game": {
         "title": "Animal Crossing",
@@ -7145,16 +7145,16 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 1034,
+        "stars": 1043,
         "firstReleaseAt": "2026-10-22T14:46:06Z",
         "latestRelease": {
-          "tag": "0.25.3",
-          "name": "0.25.3 - Mid-quest joining, Mod support, Bugfixes",
-          "publishedAt": "2026-12-30T23:17:36Z",
-          "htmlUrl": "https://github.com/morerokk/MHGURecomp/releases/tag/0.25.3"
+          "tag": "0.25.4",
+          "name": "0.25.4 - Bugfixes",
+          "publishedAt": "2026-12-31T16:12:00Z",
+          "htmlUrl": "https://github.com/morerokk/MHGURecomp/releases/tag/0.25.4"
         },
-        "releaseCount": 105,
-        "totalDownloads": 187216
+        "releaseCount": 106,
+        "totalDownloads": 190330
       },
       "game": {
         "title": "Monster Hunter Generations Ultimate",
@@ -7230,16 +7230,16 @@
           "steam-deck",
           "vulkan"
         ],
-        "stars": 620,
+        "stars": 618,
         "firstReleaseAt": "2026-10-22T23:46:03Z",
         "latestRelease": {
-          "tag": "v0.8.0",
-          "name": "v0.8.0",
-          "publishedAt": "2026-12-25T23:32:54Z",
-          "htmlUrl": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/tag/v0.8.0"
+          "tag": "v0.8.1",
+          "name": "v0.8.1",
+          "publishedAt": "2027-01-01T03:42:04Z",
+          "htmlUrl": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/tag/v0.8.1"
         },
-        "releaseCount": 13,
-        "totalDownloads": 192692
+        "releaseCount": 14,
+        "totalDownloads": 196467
       },
       "game": {
         "title": "Metroid Dread",
@@ -7305,7 +7305,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 398,
+        "stars": 397,
         "firstReleaseAt": "2026-10-16T16:04:46Z",
         "latestRelease": {
           "tag": "v0.8.1",
@@ -7314,7 +7314,7 @@
           "htmlUrl": "https://github.com/lesca-191204/killzone-shadowfall-pc/releases/tag/v0.8.1"
         },
         "releaseCount": 14,
-        "totalDownloads": 37447
+        "totalDownloads": 37611
       },
       "game": {
         "title": "Killzone: Shadow Fall",
@@ -7376,7 +7376,7 @@
         "homepage": null,
         "license": "GPL-2.0",
         "topics": [],
-        "stars": 467,
+        "stars": 466,
         "firstReleaseAt": "2026-10-17T23:28:51Z",
         "latestRelease": {
           "tag": "v0.1.15",
@@ -7385,7 +7385,7 @@
           "htmlUrl": "https://github.com/LucaPazienza/gravityrush_pc/releases/tag/v0.1.15"
         },
         "releaseCount": 16,
-        "totalDownloads": 30893
+        "totalDownloads": 31026
       },
       "game": {
         "title": "Gravity Rush Remastered",
@@ -7454,7 +7454,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 908,
+        "stars": 910,
         "firstReleaseAt": "2026-10-30T13:25:53Z",
         "latestRelease": {
           "tag": "v0.3.1",
@@ -7463,7 +7463,7 @@
           "htmlUrl": "https://github.com/gothamor/gta-vcs-recomp/releases/tag/v0.3.1"
         },
         "releaseCount": 13,
-        "totalDownloads": 54280
+        "totalDownloads": 54706
       },
       "game": {
         "title": "Grand Theft Auto: Vice City Stories",
@@ -7617,7 +7617,7 @@
           "playstation-4",
           "ps4"
         ],
-        "stars": 732,
+        "stars": 731,
         "firstReleaseAt": "2026-10-15T02:55:33Z",
         "latestRelease": {
           "tag": "v2.2.0",
@@ -7626,7 +7626,7 @@
           "htmlUrl": "https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v2.2.0"
         },
         "releaseCount": 27,
-        "totalDownloads": 92406
+        "totalDownloads": 92942
       },
       "game": {
         "title": "Dragon's Crown Pro",
@@ -7691,7 +7691,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 335,
+        "stars": 337,
         "firstReleaseAt": "2026-10-05T06:27:45Z",
         "latestRelease": {
           "tag": "v2.1.5",
@@ -7700,7 +7700,7 @@
           "htmlUrl": "https://github.com/TekRantGaming/king-kong-recompiled/releases/tag/v2.1.5"
         },
         "releaseCount": 45,
-        "totalDownloads": 101477
+        "totalDownloads": 102272
       },
       "game": {
         "title": "Peter Jackson's King Kong: The Official Game of the Movie",
@@ -7781,7 +7781,7 @@
           "htmlUrl": "https://github.com/raulzrrs/letsgo-recomp/releases/tag/v0.7.8"
         },
         "releaseCount": 23,
-        "totalDownloads": 206439
+        "totalDownloads": 207527
       },
       "game": {
         "title": "Pokémon: Let's Go, Pikachu!",
@@ -7848,7 +7848,7 @@
           "ps1",
           "recomp"
         ],
-        "stars": 323,
+        "stars": 324,
         "firstReleaseAt": "2026-10-01T07:44:58Z",
         "latestRelease": {
           "tag": "v1.0.4",
@@ -7857,7 +7857,7 @@
           "htmlUrl": "https://github.com/BlackLabelHQ/MediEvilRecomp/releases/tag/v1.0.4"
         },
         "releaseCount": 7,
-        "totalDownloads": 12967
+        "totalDownloads": 13046
       },
       "game": {
         "title": "MediEvil",
@@ -7920,7 +7920,7 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 292,
+        "stars": 291,
         "firstReleaseAt": "2026-05-02T20:51:23Z",
         "latestRelease": {
           "tag": "1.15.0",
@@ -7929,7 +7929,7 @@
           "htmlUrl": "https://github.com/SolarCookies/TiP-Recomp/releases/tag/1.15.0"
         },
         "releaseCount": 7,
-        "totalDownloads": 16004
+        "totalDownloads": 16046
       },
       "game": {
         "title": "Viva Piñata: Trouble in Paradise",
@@ -8004,7 +8004,7 @@
           "htmlUrl": "https://github.com/beatrixzy/PGR4-Recomp/releases/tag/v2.0.2"
         },
         "releaseCount": 9,
-        "totalDownloads": 18121
+        "totalDownloads": 18164
       },
       "game": {
         "title": "Project Gotham Racing 4",
@@ -8074,7 +8074,7 @@
           "htmlUrl": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.8"
         },
         "releaseCount": 31,
-        "totalDownloads": 16782
+        "totalDownloads": 16716
       },
       "game": {
         "title": "Dragon Ball Z: Budokai HD Collection",
@@ -8139,7 +8139,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 279,
+        "stars": 280,
         "firstReleaseAt": "2026-10-05T19:38:35Z",
         "latestRelease": {
           "tag": "v0.4.2-beta",
@@ -8148,7 +8148,7 @@
           "htmlUrl": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta"
         },
         "releaseCount": 9,
-        "totalDownloads": 19923
+        "totalDownloads": 20003
       },
       "game": {
         "title": "Naruto: Rise of a Ninja",
@@ -8220,7 +8220,7 @@
           "htmlUrl": "https://github.com/masterspike52/reNut/releases/tag/gonnatakeasmallbreak"
         },
         "releaseCount": 32,
-        "totalDownloads": 32813
+        "totalDownloads": 32893
       },
       "game": {
         "title": "Banjo-Kazooie: Nuts & Bolts",
@@ -8370,7 +8370,7 @@
         "homepage": null,
         "license": "GPL-3.0",
         "topics": [],
-        "stars": 359,
+        "stars": 360,
         "firstReleaseAt": "2026-10-19T23:33:06Z",
         "latestRelease": {
           "tag": "v0.8.5",
@@ -8379,7 +8379,7 @@
           "htmlUrl": "https://github.com/smm2recomp/smm2recomp/releases/tag/v0.8.5"
         },
         "releaseCount": 50,
-        "totalDownloads": 32710
+        "totalDownloads": 32926
       },
       "game": {
         "title": "Super Mario Maker 2",
@@ -8449,7 +8449,7 @@
           "htmlUrl": "https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.5.0"
         },
         "releaseCount": 125,
-        "totalDownloads": 50946
+        "totalDownloads": 51207
       },
       "game": {
         "title": "Mega Man X",
@@ -8530,7 +8530,7 @@
           "htmlUrl": "https://github.com/mstan/MegaManX4Recomp/releases/tag/v1.0.39"
         },
         "releaseCount": 99,
-        "totalDownloads": 23616
+        "totalDownloads": 23750
       },
       "game": {
         "title": "Mega Man X4",
@@ -8603,7 +8603,7 @@
           "htmlUrl": "https://github.com/Nycolazs/ProjectDodo/releases/tag/v0.13.0"
         },
         "releaseCount": 25,
-        "totalDownloads": 56688
+        "totalDownloads": 57275
       },
       "game": {
         "title": "Animal Crossing: New Horizons",
@@ -8668,7 +8668,7 @@
         "homepage": null,
         "license": "MIT",
         "topics": [],
-        "stars": 57,
+        "stars": 56,
         "firstReleaseAt": "2026-10-12T15:59:16Z",
         "latestRelease": {
           "tag": "v0.1.0",
@@ -8677,7 +8677,7 @@
           "htmlUrl": "https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0"
         },
         "releaseCount": 1,
-        "totalDownloads": 4840
+        "totalDownloads": 4904
       },
       "game": {
         "title": "God of War II",
@@ -8739,16 +8739,16 @@
         "homepage": null,
         "license": null,
         "topics": [],
-        "stars": 6377,
+        "stars": 6402,
         "firstReleaseAt": "2026-10-17T05:45:49Z",
         "latestRelease": {
           "tag": "nightly",
-          "name": "Nightly 0.7.3-beta.1-nightly.202612310118",
-          "publishedAt": "2026-12-31T01:28:23Z",
+          "name": "Nightly 0.7.3-beta.1-nightly.202701010102",
+          "publishedAt": "2027-01-01T01:11:49Z",
           "htmlUrl": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly"
         },
         "releaseCount": 16,
-        "totalDownloads": 547142
+        "totalDownloads": 552172
       },
       "game": {
         "title": "The Legend of Zelda: Breath of the Wild",
